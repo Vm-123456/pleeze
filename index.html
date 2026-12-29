@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Peelz Factory creates responsible organic-waste solutions for homes, farms, and animals." />
+    <title>Peelz Factory Pvt. Ltd.</title>
+    <script>
+      const savedTheme = localStorage.getItem("peelz-theme");
+      document.documentElement.dataset.theme = savedTheme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=nowrap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="nav-shell">
+        <a class="brand" href="#top" aria-label="Peelz Factory home">
+          <img src="https://peelzfactory.com/images/logo.png" alt="Peelz Factory" />
+        </a>
+        <nav class="nav-actions" aria-label="Main navigation">
+          <a class="call-btn" href="tel:+919971506594">Call us</a>
+          <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+            <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+            <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.6 8.6 0 0 1 8.6 3.8 8.7 8.7 0 1 0 20.2 15.4Z"></path></svg>
+          </button>
+          <a class="icon-btn" href="#cart" aria-label="Cart with 0 items">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h2l2.2 10.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L20.5 7H6.1M9.5 20a1 1 0 1 1-2 0 1 1 0 0 1 2 0Zm9 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"/></svg>
+            <span class="cart-count">0</span>
+          </a>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </nav>
+      </div>
+      <nav class="mobile-menu" aria-label="Mobile navigation">
+        <a href="#top">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About us</a>
+        <a href="#impact">Our impact</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <div class="announcement">
+        <div class="announcement-inner">
+          <span>Add products to cart, click checkout — it's on its way!</span>
+          <a href="#products">Order here</a>
+        </div>
+      </div>
+
+      <div class="ticker" aria-label="Bulk order information">
+        <div class="ticker-track">
+          <span>For bulk and white-label orders, contact us on 99715 06594.</span>
+          <span>For bulk and white-label orders, contact us on 99715 06594.</span>
+          <span>For bulk and white-label orders, contact us on 99715 06594.</span>
+        </div>
+      </div>
+
+      <section class="hero section-shell reveal">
+        <div class="hero-copy">
+          <p class="eyebrow">Restore nature. Everyday.</p>
+          <h1>Turning<br />organic waste<br />into a better<br />future.</h1>
+          <p class="hero-text">We develop responsible agricultural, household, and animal-care solutions from organic waste, helping communities live and grow with less chemical impact.</p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="#products">Explore products <span>→</span></a>
+            <a class="secondary-btn" href="#about">Meet our team</a>
+          </div>
+        </div>
+        <div class="hero-visual tilt-card" data-tilt>
+          <div class="hero-image-wrap">
+            <img src="https://peelzfactory.com/images/farm.png" alt="Farmers working in a green agricultural field" />
+            <div class="image-badge"><strong>100%</strong><span>Nature-led</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="products section-shell" id="products">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">Our product range</p>
+            <h2>Natural solutions for every part of life.</h2>
+          </div>
+          <a class="text-link" href="#products">Explore all products <span>→</span></a>
+        </div>
+        <div class="product-carousel" aria-label="Product categories">
+          <button class="carousel-btn carousel-prev" type="button" aria-label="Previous products">←</button>
+          <div class="product-viewport">
+            <div class="product-grid">
+              <article class="product-card reveal tilt-card" data-tilt>
+                <div class="product-image"><img src="https://peelzfactory.com/images/HomeCare.png" alt="Home care products" /></div>
+                <div class="product-copy"><span>01</span><h3>Home care</h3><p>Natural, effective solutions for cleaner homes that are safer for families, pets, and the environment.</p></div>
+              </article>
+              <article class="product-card reveal tilt-card" data-tilt>
+                <div class="product-image"><img src="https://peelzfactory.com/images/Agriculture.png" alt="Agriculture products" /></div>
+                <div class="product-copy"><span>02</span><h3>Agriculture</h3><p>Bio-enzyme and organic products that help farmers improve soil health and grow with confidence.</p></div>
+              </article>
+              <article class="product-card reveal tilt-card" data-tilt>
+                <div class="product-image"><img src="https://peelzfactory.com/images/Animalcare.png" alt="Animal care products" /></div>
+                <div class="product-copy"><span>03</span><h3>Animal care</h3><p>Gentle, plant-based care products designed to support healthier animals and cleaner living spaces.</p></div>
+              </article>
+              <article class="product-card reveal tilt-card" data-tilt>
+                <div class="product-image"><img src="https://peelzfactory.com/images/farm.png" alt="Farm solutions" /></div>
+                <div class="product-copy"><span>04</span><h3>Farm solutions</h3><p>Responsible soil and crop care solutions for stronger roots, healthier harvests, and sustainable farming.</p></div>
+              </article>
+              <article class="product-card reveal tilt-card" data-tilt>
+                <div class="product-image"><img src="https://peelzfactory.com/images/v.2.png" alt="Community initiatives" /></div>
+                <div class="product-copy"><span>05</span><h3>Community care</h3><p>Practical programs that bring safe, sustainable, and locally useful products to more communities.</p></div>
+              </article>
+            </div>
+          </div>
+          <button class="carousel-btn carousel-next" type="button" aria-label="Next products">→</button>
+          <div class="carousel-dots" aria-label="Choose product slide"></div>
+        </div>
+      </section>
+
+      <section class="recognition section-shell" id="impact">
+        <div class="recognition-card reveal">
+          <div class="recognition-image tilt-card" data-tilt>
+            <img src="https://peelzfactory.com/images/v.2.png" alt="At Home event at the President's House in New Delhi" />
+          </div>
+          <div class="recognition-copy">
+            <p class="eyebrow">President's House</p>
+            <h2>At Home reception at Rashtrapati Bhavan on Republic Day</h2>
+            <p>At Home, an event hosted at the President's House in New Delhi on 26 January 2026, our work was part of a meaningful national gathering.</p>
+            <p>The occasion also connected us with the PMO India, the District Magistrate of Sambhal, and the Commissioner of Moradabad.</p>
+            <a class="outline-btn" href="https://wa.me/919971506594?text=Hi%2C%20I%20am%20interested%20in%20working%20with%20you">Work with us <span>↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="values section-shell" id="about">
+        <div class="values-intro reveal">
+          <p class="eyebrow">What guides us</p>
+          <h2>Purpose built for practical change.</h2>
+          <p>Our work connects responsible production with the everyday needs of farmers, families, and the wider environment.</p>
+        </div>
+        <div class="values-carousel" aria-label="Our guiding principles">
+          <button class="carousel-btn values-prev" type="button" aria-label="Previous principles">←</button>
+          <div class="values-viewport">
+            <div class="value-grid">
+              <article class="value-card reveal">
+                <div class="value-icon">↻</div>
+                <h3>Circular waste solutions</h3>
+                <p>We turn organic waste into practical products that return value to farms, homes, and communities.</p>
+              </article>
+              <article class="value-card reveal">
+                <div class="value-icon">♢</div>
+                <h3>Safer everyday choices</h3>
+                <p>Non-toxic alternatives designed to support healthy soil, clean homes, and responsible animal care.</p>
+              </article>
+              <article class="value-card reveal">
+                <div class="value-icon">◎</div>
+                <h3>People-led progress</h3>
+                <p>We work alongside farmers and local communities to make sustainable practices accessible and useful.</p>
+              </article>
+            </div>
+          </div>
+          <button class="carousel-btn values-next" type="button" aria-label="Next principles">→</button>
+          <div class="carousel-dots values-dots" aria-label="Choose principle slide"></div>
+        </div>
+      </section>
+
+      <section class="cta section-shell reveal">
+        <div>
+          <p class="eyebrow">Take the next step</p>
+          <h2>Make a more responsible choice.</h2>
+          <p>Explore products and partnerships that move everyday sustainability from intention to action.</p>
+        </div>
+        <a class="primary-btn" href="#products">Browse the catalogue <span>→</span></a>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div class="footer-grid section-shell">
+        <div>
+          <img class="footer-logo" src="https://peelzfactory.com/images/logo.png" alt="Peelz Factory" />
+          <p>Responsible products and partnerships for cleaner homes, healthier farms, and stronger communities.</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <a href="#top">Home</a><a href="#about">Founders</a><a href="#products">Products</a><a href="#impact">Recognition</a>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <a href="tel:+919971506594">+91 99715 06594</a>
+          <a href="tel:+919599429229">+91 95994 29229</a>
+          <p>Badi Garhi, Gawan, Sambhal, Uttar Pradesh</p>
+          <p>Mon – Fri : 10 am – 7 pm</p>
+        </div>
+      </div>
+      <div class="copyright section-shell">© 2024 Peelz Factory. All rights reserved.</div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
