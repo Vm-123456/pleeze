@@ -58,22 +58,31 @@ a { color: inherit; text-decoration: none; }
 .section-shell { width: min(1120px, calc(100% - 64px)); margin-inline: auto; }
 
 .site-header { position: sticky; top: 0; z-index: 100; background: var(--header-bg); backdrop-filter: blur(14px); border-bottom: 1px solid var(--header-border); }
-.nav-shell { height: 102px; width: min(1120px, calc(100% - 64px)); margin: auto; display: flex; align-items: center; justify-content: space-between; }
-.brand img { width: 174px; height: 72px; object-fit: contain; }
+.nav-shell { height: 102px; width: min(1400px, calc(100% - 64px)); margin: auto; display: flex; align-items: center; gap: 28px; }
+.brand { flex-shrink: 0; }
+.brand img { width: 270px; height: 100px; object-fit: contain; }
+.primary-nav { display: flex; align-items: center; gap: 30px; margin-left: auto; white-space: nowrap; }
+.primary-nav a { padding: 8px 0 10px; border-bottom: 3px solid transparent; font-size: 17px; }
+.primary-nav a:hover, .primary-nav a.active { border-bottom-color: #a7c7a6; }
 .nav-actions { display: flex; align-items: center; gap: 12px; }
-.call-btn, .icon-btn, .menu-btn, .theme-toggle { height: 54px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); }
-.call-btn { display: grid; place-items: center; padding: 0 23px; color: var(--button-text); background: var(--button-bg); font-weight: 700; }
-.icon-btn { width: 54px; display: grid; place-items: center; position: relative; }
+.call-btn, .icon-btn, .menu-btn, .theme-toggle { height: 46px; border: 1px solid var(--line); border-radius: 11px; background: var(--surface); color: var(--ink); }
+.call-btn { display: grid; place-items: center; padding: 0 17px; color: var(--button-text); background: var(--button-bg); font-weight: 700; }
+.icon-btn { width: 46px; display: grid; place-items: center; position: relative; }
 .icon-btn svg { width: 25px; fill: none; stroke: var(--ink); stroke-width: 1.8; }
-.theme-toggle { width: 54px; display: grid; place-items: center; cursor: pointer; transition: background .2s ease, border-color .2s ease; }
+.theme-toggle { width: 46px; display: none; place-items: center; cursor: pointer; transition: background .2s ease, border-color .2s ease; }
 .theme-toggle:hover { background: var(--surface-soft); }
 .theme-icon { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .theme-icon-moon { display: none; }
 [data-theme="dark"] .theme-icon-sun { display: none; }
 [data-theme="dark"] .theme-icon-moon { display: block; }
-.theme-toggle:focus-visible, .menu-btn:focus-visible, .icon-btn:focus-visible, .call-btn:focus-visible { outline: 3px solid #8dbc36; outline-offset: 3px; }
+.theme-toggle:focus-visible, .menu-btn:focus-visible, .icon-btn:focus-visible, .call-btn:focus-visible, .social-links a:focus-visible, .primary-nav a:focus-visible { outline: 3px solid #8dbc36; outline-offset: 3px; }
 .cart-count { display: none; }
-.menu-btn { width: 54px; display: grid; align-content: center; justify-content: center; gap: 5px; cursor: pointer; }
+.social-links { display: flex; align-items: center; gap: 12px; }
+.social-links a { width: 44px; height: 44px; display: grid; place-items: center; border: 2px solid #a7c7a6; border-radius: 50%; color: var(--ink); }
+.social-links svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.social-links .social-dot { fill: currentColor; stroke: none; }
+.social-links .facebook-mark { fill: currentColor; stroke: none; }
+.menu-btn { width: 46px; display: none; align-content: center; justify-content: center; gap: 5px; cursor: pointer; }
 .menu-btn span { width: 21px; height: 2px; background: var(--ink); transition: .25s ease; }
 .menu-btn.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
 .menu-btn.active span:nth-child(2) { opacity: 0; }
@@ -258,6 +267,14 @@ a { color: inherit; text-decoration: none; }
   .values-carousel { padding-inline: 52px; }
   .value-card { flex-basis: calc((100% - 20px) / 2); }
   .footer-grid { grid-template-columns: 1.5fr 1fr 1fr; gap: 30px; }
+}
+
+@media (max-width: 1100px) {
+  .primary-nav, .social-links { display: none; }
+  .theme-toggle, .menu-btn { display: grid; }
+  .nav-shell { height: 82px; }
+  .brand img { width: 150px; height: 62px; }
+  .mobile-menu { top: 82px; }
 }
 
 @media (max-width: 620px) {
